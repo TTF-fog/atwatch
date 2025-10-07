@@ -39,3 +39,20 @@ This ended up pretty well on the performance side
 it fits very nicely into our performance budget :D
   
 
+## 10/7/2025 - Schematic + Software Improvements  
+
+### Schematic
+I created the schematic for the watch in KiCad. Its fairly simple, tho i did try and make it better than my usual messes. The components are fairly simple, just
+
+- ATTiny85
+- SSD1306
+- DS1307
+
+One unfortunate thing was that some genius made the only external interrupt the same as SCL, meaning i'll have to use a inferior digital interrupt for the SQW output
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODc0LCJwdXIiOiJibG9iX2lkIn19--ce85801d9affb5a09771cc5c944de664fd72e530/image.png)
+
+### Software
+I added multi font rendering and a software face to the library. this was surprisingly difficult as there's a different method for rendering large fonts, which takes place in two parts, but it now should have support for most fonts. I also added a stopwatch  based on interrupts instead of busy waiting even though there wasn't really a need.
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6OTAzLCJwdXIiOiJibG9iX2lkIn19--8b83c54cb2cbefe0e292e9b056e9e3282137da25/image.png)
+ignore the yakult stand   
+
